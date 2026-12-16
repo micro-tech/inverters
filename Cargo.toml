@@ -1,0 +1,7 @@
+[workspace]
+resolver = "2"
+members = ["crates/netms-proto", "crates/netms-cli", "crates/netms-server"]
+
+[workspace.package]
+edition = "2021"
+license = "MIT OR Apache-2.0"

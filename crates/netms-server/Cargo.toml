@@ -1,0 +1,12 @@
+[package]
+name = "netms-server"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+description = "Local-only NETMS poll storage server for the R630 (LAN API + UI, no cloud)"
+
+[[bin]]
+name = "netms-server"
+path = "src/main.rs"
+
+[dependencies]
